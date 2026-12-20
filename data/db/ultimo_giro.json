@@ -1,11 +1,14 @@
 {
- "giorno": "2026-12-18",
+ "giorno": "2026-12-19",
  "stazioni_pronte": {
-  "pluvio": "142/142"
+  "igro": "71/71",
+  "anemo": "33/47",
+  "termo": "0/90",
+  "pluvio": "0/142"
  },
  "chiusi": [
-  "2026-12-18 pluvio"
+  "2026-12-19 igro"
  ],
- "secondi": 170,
- "quando": "2026-12-19T23:14+01:00"
+ "secondi": 434,
+ "quando": "2026-12-20T11:56+01:00"
 }
