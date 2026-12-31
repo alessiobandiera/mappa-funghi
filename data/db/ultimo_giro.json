@@ -1,9 +1,11 @@
 {
  "giorno": "2026-12-30",
  "stazioni_pronte": {
-  "pluvio": "101/142"
+  "pluvio": "139/142"
  },
- "chiusi": [],
- "secondi": 434,
- "quando": "2026-12-31T16:29+01:00"
+ "chiusi": [
+  "2026-12-30 pluvio"
+ ],
+ "secondi": 184,
+ "quando": "2026-12-31T23:03+01:00"
 }
