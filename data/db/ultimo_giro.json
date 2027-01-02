@@ -1,15 +1,14 @@
 {
  "giorno": "2027-01-01",
  "stazioni_pronte": {
-  "igro": "71/71",
-  "anemo": "33/47",
-  "termo": "0/90",
+  "anemo": "46/47",
+  "termo": "89/90",
   "pluvio": "0/142"
  },
  "chiusi": [
-  "2026-12-31 pluvio",
-  "2027-01-01 igro"
+  "2027-01-01 anemo",
+  "2027-01-01 termo"
  ],
- "secondi": 434,
- "quando": "2027-01-02T13:18+01:00"
+ "secondi": 433,
+ "quando": "2027-01-02T15:42+01:00"
 }
